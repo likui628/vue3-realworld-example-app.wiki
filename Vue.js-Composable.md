@@ -1,3 +1,1 @@
-### Composables vs Mixins
-1. They can solve the same problems **better**
-1. And they cans solve **even more** problems
+[What is a Vue.js Composable?](https://vueschool.io/articles/vuejs-tutorials/what-is-a-vue-js-composable/)
